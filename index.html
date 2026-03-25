@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Event Registration</title>
+</head>
+<body>
+
+<h2>Register for Event</h2>
+
+<form onsubmit="submitForm(event)">
+  <input type="text" placeholder="Name" required><br><br>
+  <input type="email" placeholder="Email" required><br><br>
+  
+  <select>
+    <option>Workshop</option>
+    <option>Seminar</option>
+  </select><br><br>
+
+  <button type="submit">Register</button>
+</form>
+
+<p id="msg"></p>
+
+<script>
+function submitForm(e){
+  e.preventDefault();
+  document.getElementById("msg").innerText = "Registration Successful!";
+}
+</script>
+
+</body>
+</html>
